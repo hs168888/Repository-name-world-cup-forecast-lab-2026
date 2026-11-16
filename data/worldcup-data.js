@@ -1,9 +1,9 @@
 window.WORLD_CUP_DATA = {
-  "lastUpdated": "2026-11-14",
-  "rankingDate": "2026-11-14",
-  "eloDate": "2026-11-14",
+  "lastUpdated": "2026-11-15",
+  "rankingDate": "2026-11-15",
+  "eloDate": "2026-11-15",
   "oddsDate": "2026-06-03",
-  "sourceLabel": "2026 真实分组与赛程；球队强度每日自动同步 World Football Elo（非临场实时，2026-11-14）",
+  "sourceLabel": "2026 真实分组与赛程；球队强度每日自动同步 World Football Elo（非临场实时，2026-11-15）",
   "dataQuality": {
     "confirmed": [
       "2026 A-L 分组",
@@ -105,36 +105,36 @@ window.WORLD_CUP_DATA = {
     "法国": 4,
     "西班牙": 1,
     "阿根廷": 2,
-    "英格兰": 3,
+    "英格兰": 2,
     "葡萄牙": 5,
     "巴西": 8,
     "荷兰": 8,
     "摩洛哥": 14,
-    "比利时": 10,
+    "比利时": 6,
     "德国": 12,
     "克罗地亚": 18,
     "哥伦比亚": 7,
     "塞内加尔": 23,
-    "墨西哥": 16,
+    "墨西哥": 22,
     "美国": 24,
     "乌拉圭": 16,
     "日本": 13,
     "瑞士": 10,
     "伊朗": 32,
-    "土耳其": 29,
+    "土耳其": 31,
     "厄瓜多尔": 19,
-    "奥地利": 21,
+    "奥地利": 20,
     "韩国": 41,
     "澳大利亚": 24,
     "阿尔及利亚": 33,
     "埃及": 40,
     "加拿大": 29,
     "挪威": 15,
-    "巴拿马": 54,
+    "巴拿马": 53,
     "科特迪瓦": 35,
     "瑞典": 28,
     "巴拉圭": 22,
-    "捷克": 53,
+    "捷克": 56,
     "苏格兰": 37,
     "突尼斯": 85,
     "刚果民主共和国": 45,
@@ -147,9 +147,9 @@ window.WORLD_CUP_DATA = {
     "波黑": 50,
     "佛得角": 68,
     "加纳": 81,
-    "库拉索": 84,
-    "海地": 72,
-    "新西兰": 69
+    "库拉索": 85,
+    "海地": 73,
+    "新西兰": 72
   },
   "hostTeams": [
     "墨西哥",
@@ -158,7 +158,7 @@ window.WORLD_CUP_DATA = {
   ],
   "teamOverrides": {
     "法国": {
-      "elo": 2066,
+      "elo": 2069,
       "marketOdds": 6.5,
       "attack": 94,
       "defense": 91,
@@ -166,10 +166,10 @@ window.WORLD_CUP_DATA = {
       "squadValue": 96,
       "setPieces": 82,
       "eloRank": 4,
-      "eloUpdated": "2026-11-12"
+      "eloUpdated": "2026-11-15"
     },
     "西班牙": {
-      "elo": 2290,
+      "elo": 2258,
       "marketOdds": 12,
       "attack": 91,
       "defense": 89,
@@ -177,7 +177,7 @@ window.WORLD_CUP_DATA = {
       "squadValue": 94,
       "setPieces": 78,
       "eloRank": 1,
-      "eloUpdated": "2026-11-12"
+      "eloUpdated": "2026-11-15"
     },
     "阿根廷": {
       "elo": 2157,
@@ -191,15 +191,15 @@ window.WORLD_CUP_DATA = {
       "eloUpdated": "2026-11-13"
     },
     "英格兰": {
-      "elo": 2150,
+      "elo": 2182,
       "marketOdds": 9.5,
       "attack": 89,
       "defense": 88,
       "goalkeeper": 83,
       "squadValue": 95,
       "setPieces": 90,
-      "eloRank": 3,
-      "eloUpdated": "2026-11-12"
+      "eloRank": 2,
+      "eloUpdated": "2026-11-15"
     },
     "葡萄牙": {
       "elo": 1996,
@@ -246,15 +246,15 @@ window.WORLD_CUP_DATA = {
       "eloUpdated": "2026-11-13"
     },
     "比利时": {
-      "elo": 1971,
+      "elo": 1994,
       "marketOdds": 31,
       "attack": 84,
       "defense": 80,
       "goalkeeper": 82,
       "squadValue": 86,
       "setPieces": 82,
-      "eloRank": 10,
-      "eloUpdated": "2026-11-12"
+      "eloRank": 6,
+      "eloUpdated": "2026-11-15"
     },
     "摩洛哥": {
       "elo": 1898,
@@ -285,9 +285,9 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 80,
       "squadValue": 82,
       "setPieces": 83,
-      "elo": 1852,
+      "elo": 1858,
       "eloRank": 18,
-      "eloUpdated": "2026-11-12"
+      "eloUpdated": "2026-11-15"
     },
     "乌拉圭": {
       "marketOdds": 51,
@@ -318,9 +318,9 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 78,
       "squadValue": 76,
       "setPieces": 78,
-      "elo": 1868,
-      "eloRank": 16,
-      "eloUpdated": "2026-10-06"
+      "elo": 1837,
+      "eloRank": 22,
+      "eloUpdated": "2026-11-14"
     },
     "日本": {
       "marketOdds": 81,
@@ -396,7 +396,7 @@ window.WORLD_CUP_DATA = {
       "squadValue": 77,
       "setPieces": 79,
       "elo": 1849,
-      "eloRank": 21,
+      "eloRank": 20,
       "eloUpdated": "2026-11-14"
     },
     "土耳其": {
@@ -406,9 +406,9 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 76,
       "squadValue": 78,
       "setPieces": 80,
-      "elo": 1753,
-      "eloRank": 29,
-      "eloUpdated": "2026-11-12"
+      "elo": 1750,
+      "eloRank": 31,
+      "eloUpdated": "2026-11-15"
     },
     "澳大利亚": {
       "marketOdds": 201,
@@ -571,9 +571,9 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 75,
       "squadValue": 71,
       "setPieces": 82,
-      "elo": 1653,
-      "eloRank": 53,
-      "eloUpdated": "2026-11-12"
+      "elo": 1647,
+      "eloRank": 56,
+      "eloUpdated": "2026-11-15"
     },
     "南非": {
       "marketOdds": 501,
@@ -626,9 +626,9 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 70,
       "squadValue": 61,
       "setPieces": 72,
-      "elo": 1650,
-      "eloRank": 54,
-      "eloUpdated": "2026-11-12"
+      "elo": 1661,
+      "eloRank": 53,
+      "eloUpdated": "2026-11-15"
     },
     "卡塔尔": {
       "marketOdds": 801,
@@ -649,7 +649,7 @@ window.WORLD_CUP_DATA = {
       "squadValue": 58,
       "setPieces": 68,
       "elo": 1552,
-      "eloRank": 72,
+      "eloRank": 73,
       "eloUpdated": "2026-11-14"
     },
     "库拉索": {
@@ -659,9 +659,9 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 66,
       "squadValue": 58,
       "setPieces": 68,
-      "elo": 1495,
-      "eloRank": 84,
-      "eloUpdated": "2026-11-12"
+      "elo": 1484,
+      "eloRank": 85,
+      "eloUpdated": "2026-11-15"
     },
     "新西兰": {
       "marketOdds": 1001,
@@ -670,9 +670,9 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 67,
       "squadValue": 56,
       "setPieces": 72,
-      "elo": 1561,
-      "eloRank": 69,
-      "eloUpdated": "2026-11-12"
+      "elo": 1563,
+      "eloRank": 72,
+      "eloUpdated": "2026-11-15"
     },
     "佛得角": {
       "marketOdds": 1001,
