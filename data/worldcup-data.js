@@ -108,7 +108,7 @@ window.WORLD_CUP_DATA = {
     "英格兰": 2,
     "葡萄牙": 5,
     "巴西": 8,
-    "荷兰": 11,
+    "荷兰": 10,
     "摩洛哥": 14,
     "比利时": 6,
     "德国": 10,
@@ -149,7 +149,7 @@ window.WORLD_CUP_DATA = {
     "加纳": 79,
     "库拉索": 85,
     "海地": 73,
-    "新西兰": 72
+    "新西兰": 71
   },
   "hostTeams": [
     "墨西哥",
@@ -224,14 +224,14 @@ window.WORLD_CUP_DATA = {
       "eloUpdated": "2026-11-17"
     },
     "荷兰": {
-      "elo": 1952,
+      "elo": 1953,
       "marketOdds": 19,
       "attack": 86,
       "defense": 87,
       "goalkeeper": 83,
       "squadValue": 88,
       "setPieces": 84,
-      "eloRank": 11,
+      "eloRank": 10,
       "eloUpdated": "2026-11-16"
     },
     "德国": {
@@ -274,7 +274,7 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 78,
       "squadValue": 80,
       "setPieces": 77,
-      "elo": 1811,
+      "elo": 1810,
       "eloRank": 24,
       "eloUpdated": "2026-11-17"
     },
@@ -417,7 +417,7 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 74,
       "squadValue": 67,
       "setPieces": 80,
-      "elo": 1773,
+      "elo": 1772,
       "eloRank": 28,
       "eloUpdated": "2026-11-17"
     },
@@ -671,7 +671,7 @@ window.WORLD_CUP_DATA = {
       "squadValue": 56,
       "setPieces": 72,
       "elo": 1563,
-      "eloRank": 72,
+      "eloRank": 71,
       "eloUpdated": "2026-11-15"
     },
     "佛得角": {
