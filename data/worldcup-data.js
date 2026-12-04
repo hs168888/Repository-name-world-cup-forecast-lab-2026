@@ -582,7 +582,7 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 70,
       "squadValue": 64,
       "setPieces": 72,
-      "elo": 1593,
+      "elo": 1592,
       "eloRank": 64,
       "eloUpdated": "2026-11-17"
     },
