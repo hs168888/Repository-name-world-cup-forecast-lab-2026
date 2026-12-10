@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-17",
-  "rankingDate": "2026-11-17",
-  "eloDate": "2026-11-17",
-  "sourceLabel": "2026 真实分组与赛程；球队强度每日自动同步 World Football Elo（非临场实时，2026-11-17）",
+  "lastUpdated": "2026-12-09",
+  "rankingDate": "2026-12-09",
+  "eloDate": "2026-12-09",
+  "sourceLabel": "2026 真实分组与赛程；球队强度每日自动同步 World Football Elo（非临场实时，2026-12-09）",
   "dataQuality": {
     "confirmed": [
       "2026 A-L 分组",
@@ -74,7 +74,7 @@
     "英格兰": 2,
     "克罗地亚": 18,
     "加纳": 79,
-    "巴拿马": 53
+    "巴拿马": 55
   },
   "teamOverrides": {
     "墨西哥": {
@@ -83,7 +83,7 @@
       "eloUpdated": "2026-11-17"
     },
     "南非": {
-      "elo": 1592,
+      "elo": 1593,
       "eloRank": 64,
       "eloUpdated": "2026-11-17"
     },
@@ -148,7 +148,7 @@
       "eloUpdated": "2026-11-17"
     },
     "澳大利亚": {
-      "elo": 1773,
+      "elo": 1772,
       "eloRank": 28,
       "eloUpdated": "2026-11-17"
     },
@@ -283,7 +283,7 @@
       "eloUpdated": "2026-11-17"
     },
     "乌兹别克斯坦": {
-      "elo": 1646,
+      "elo": 1645,
       "eloRank": 57,
       "eloUpdated": "2026-11-17"
     },
@@ -313,9 +313,9 @@
       "eloUpdated": "2026-11-16"
     },
     "巴拿马": {
-      "elo": 1661,
-      "eloRank": 53,
-      "eloUpdated": "2026-11-15"
+      "elo": 1649,
+      "eloRank": 55,
+      "eloUpdated": "2026-12-09"
     }
   }
 }

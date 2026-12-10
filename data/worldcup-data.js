@@ -1,9 +1,9 @@
 window.WORLD_CUP_DATA = {
-  "lastUpdated": "2026-11-17",
-  "rankingDate": "2026-11-17",
-  "eloDate": "2026-11-17",
+  "lastUpdated": "2026-12-09",
+  "rankingDate": "2026-12-09",
+  "eloDate": "2026-12-09",
   "oddsDate": "2026-06-03",
-  "sourceLabel": "2026 真实分组与赛程；球队强度每日自动同步 World Football Elo（非临场实时，2026-11-17）",
+  "sourceLabel": "2026 真实分组与赛程；球队强度每日自动同步 World Football Elo（非临场实时，2026-12-09）",
   "dataQuality": {
     "confirmed": [
       "2026 A-L 分组",
@@ -130,7 +130,7 @@ window.WORLD_CUP_DATA = {
     "埃及": 41,
     "加拿大": 29,
     "挪威": 12,
-    "巴拿马": 53,
+    "巴拿马": 55,
     "科特迪瓦": 39,
     "瑞典": 27,
     "巴拉圭": 19,
@@ -417,7 +417,7 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 74,
       "squadValue": 67,
       "setPieces": 80,
-      "elo": 1773,
+      "elo": 1772,
       "eloRank": 28,
       "eloUpdated": "2026-11-17"
     },
@@ -538,7 +538,7 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 72,
       "squadValue": 68,
       "setPieces": 73,
-      "elo": 1646,
+      "elo": 1645,
       "eloRank": 57,
       "eloUpdated": "2026-11-17"
     },
@@ -582,7 +582,7 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 70,
       "squadValue": 64,
       "setPieces": 72,
-      "elo": 1592,
+      "elo": 1593,
       "eloRank": 64,
       "eloUpdated": "2026-11-17"
     },
@@ -626,9 +626,9 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 70,
       "squadValue": 61,
       "setPieces": 72,
-      "elo": 1661,
-      "eloRank": 53,
-      "eloUpdated": "2026-11-15"
+      "elo": 1649,
+      "eloRank": 55,
+      "eloUpdated": "2026-12-09"
     },
     "卡塔尔": {
       "marketOdds": 801,
