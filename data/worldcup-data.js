@@ -149,7 +149,7 @@ window.WORLD_CUP_DATA = {
     "加纳": 79,
     "库拉索": 85,
     "海地": 73,
-    "新西兰": 71
+    "新西兰": 72
   },
   "hostTeams": [
     "墨西哥",
@@ -318,7 +318,7 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 78,
       "squadValue": 76,
       "setPieces": 78,
-      "elo": 1841,
+      "elo": 1842,
       "eloRank": 21,
       "eloUpdated": "2026-11-17"
     },
@@ -439,7 +439,7 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 76,
       "squadValue": 82,
       "setPieces": 80,
-      "elo": 1935,
+      "elo": 1934,
       "eloRank": 12,
       "eloUpdated": "2026-11-17"
     },
@@ -538,7 +538,7 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 72,
       "squadValue": 68,
       "setPieces": 73,
-      "elo": 1645,
+      "elo": 1646,
       "eloRank": 57,
       "eloUpdated": "2026-11-17"
     },
@@ -671,7 +671,7 @@ window.WORLD_CUP_DATA = {
       "squadValue": 56,
       "setPieces": 72,
       "elo": 1563,
-      "eloRank": 71,
+      "eloRank": 72,
       "eloUpdated": "2026-11-15"
     },
     "佛得角": {
