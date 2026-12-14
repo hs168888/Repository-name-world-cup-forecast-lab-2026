@@ -1,9 +1,9 @@
 window.WORLD_CUP_DATA = {
-  "lastUpdated": "2026-12-09",
-  "rankingDate": "2026-12-09",
-  "eloDate": "2026-12-09",
+  "lastUpdated": "2026-12-13",
+  "rankingDate": "2026-12-13",
+  "eloDate": "2026-12-13",
   "oddsDate": "2026-06-03",
-  "sourceLabel": "2026 真实分组与赛程；球队强度每日自动同步 World Football Elo（非临场实时，2026-12-09）",
+  "sourceLabel": "2026 真实分组与赛程；球队强度每日自动同步 World Football Elo（非临场实时，2026-12-13）",
   "dataQuality": {
     "confirmed": [
       "2026 A-L 分组",
@@ -116,7 +116,7 @@ window.WORLD_CUP_DATA = {
     "哥伦比亚": 7,
     "塞内加尔": 23,
     "墨西哥": 21,
-    "美国": 24,
+    "美国": 23,
     "乌拉圭": 17,
     "日本": 15,
     "瑞士": 9,
@@ -274,9 +274,9 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 78,
       "squadValue": 80,
       "setPieces": 77,
-      "elo": 1810,
-      "eloRank": 24,
-      "eloUpdated": "2026-11-17"
+      "elo": 1816,
+      "eloRank": 23,
+      "eloUpdated": "2026-12-13"
     },
     "克罗地亚": {
       "marketOdds": 41,
@@ -417,7 +417,7 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 74,
       "squadValue": 67,
       "setPieces": 80,
-      "elo": 1772,
+      "elo": 1773,
       "eloRank": 28,
       "eloUpdated": "2026-11-17"
     },
@@ -538,7 +538,7 @@ window.WORLD_CUP_DATA = {
       "goalkeeper": 72,
       "squadValue": 68,
       "setPieces": 73,
-      "elo": 1646,
+      "elo": 1645,
       "eloRank": 57,
       "eloUpdated": "2026-11-17"
     },
